@@ -1,4 +1,4 @@
-from flask import Flask, request, jsonify
+从 flask 导入 Flask, request, jsonify
 import pandas as pd
 import numpy as np
 
@@ -500,4 +500,4 @@ if __name__ == '__main__':
     print("牛市: 只做多 | 熊市: 只做空 | 震荡: 多空都做")
     print("监听地址: http://127.0.0.1:80/get_signal")
     print("=" * 50)
-    app.run(host='127.0.0.1', port=80, debug=False)
+    app.run(host='0.0.0.0', port=80, debug=False)
